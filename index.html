@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <title>Настройка поля</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h2>Настройка поля</h2>
+
+    <!-- Ползунок -->
+    <div class="field">
+        <label>Размер поля (2×2 — 10×10)</label>
+        <input id="sizeRange" type="range" min="2" max="10" value="2">
+        <div id="rangeValue" class="range-value">2 × 2</div>
+    </div>
+
+    <!-- Коэффициент приза -->
+    <div class="field">
+        <label>Коэффициент приза</label>
+        <input id="coefInput" min="1.1" step="0.01" type="number" value="1.1">
+        <div class="error" id="k_error"></div>
+    </div>
+
+    <!-- Количество клеток -->
+    <div class="field">
+        <label>Количество выигрышных клеток</label>
+        <input id="winsInput" type="number" min="0" value="2">
+        <div class="error" id="win_error"></div>
+    </div>
+
+    <div class="field">
+        <label>Количество проигрышных клеток</label>
+        <input id="losesInput" type="number" min="0" value="2">
+        <div class="error" id="lose_error"></div>
+    </div>
+
+    <!-- Сумма ставки и выигрыш -->
+    <div class="form-row">
+        <div class="form-group">
+            <label for="totalInput">Сумма ставки:</label>
+            <input type="text" id="totalInput" value="4">
+            <div class="error" id="totalError"></div>
+        </div>
+
+        <div class="form-group">
+            <label for="winFromSum">Сумма приза:</label>
+            <input type="text" id="winFromSum" value="2" readonly>
+            <div class="error" id="winFromSumError"></div>
+        </div>
+    </div>
+
+    <button id="createBtn">Создать поле</button>
+
+    <div class="grid-placeholder">
+        Здесь будет поле (ты добавишь это сам через JS)
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
